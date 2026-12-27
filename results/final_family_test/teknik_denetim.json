@@ -1,0 +1,16 @@
+{
+  "csv_rows": {
+    "seed_sonuclari.csv": 15,
+    "aile_ozetleri.csv": 80,
+    "alt_gruplar.csv": 105,
+    "eslesmis_farklar.csv": 160,
+    "bootstrap_ga.csv": 640,
+    "parca_sonuclari.csv": 21000
+  },
+  "legacy_checkpoint_sha256_checked": 6,
+  "new_ap_sha256_checked": 9,
+  "coordinate_tp_parity": true,
+  "bootstrap_legacy_parity": 28,
+  "raw_test_recreated": false,
+  "training_or_repair_run": false
+}

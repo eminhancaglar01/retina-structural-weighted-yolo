@@ -1,0 +1,8 @@
+# GitHub teslimi için son düzenlemeler
+
+- `retina.py evaluate`, doğrulama ve test çıktılarını bölüm, model ailesi ve seed bazında ayırır. Aynı koşunun mevcut çıktısını korur. Doğrulama JSON’unda seed alanı da kaydedilir. Altı ayrı yol, yazma ve tekrar yazmayı engelleme davranışı geçici dosyalarla sınandı.
+- `retina.py check`, COCO başlangıç ağırlığı için README ile aynı `weights/yolo26n.pt` yolunu gösterir. Başka bir klasöre taşınan teslim kopyasında bu yolun varlık ve yokluk durumları kontrol edildi. Komut bu adımda dosyanın varlığını denetler. Eğitim komutu ayrıca başlangıç ağırlığının SHA-256 kimliğini doğrular.
+- `.gitattributes` içindeki `* -text` kuralı, Git’in satır sonu dönüşümünü teslim dosyaları için devre dışı bırakır. Geçici yerel depoda `core.autocrlf=true` ve `core.autocrlf=input` ayarlarıyla dosyalar ayrı ayrı çalışma dizinlerine alındı. Her dosyanın SHA-256 değeri teslim kopyasındaki değerle eşleşti.
+- README’deki nihai FIVES tablosunun 40 sayısal hücresi beş aileye ait kayıtlı CSV ile doğrulandı. Tablo seed 42, 43 ve 44 için ortalama ve örnek standart sapmasını verir. Test kümesinin daha önce kullanıldığı açıkça belirtilir. [Nihai aile özetleri](../results/final_family_test/aile_ozetleri.csv)
+
+19 mevcut birim testi geçti. 17 özgün koşunun `results.csv`, `args.yaml` ve `best.pt` dosyaları, arşivlenmiş SHA-256 kimlikleriyle eşleşti. Özgün proje dosyaları, deney kayıtları, model ağırlıkları ve önceki ZIP korundu. Yeni eğitim, çıkarım veya deney yapılmadı. Git denetimi yerelde yürütüldü. [Teknik denetim](son_kontroller.json) · [SHA-256 manifesti](SHA256SUMS.txt)

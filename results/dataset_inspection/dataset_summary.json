@@ -1,0 +1,89 @@
+{
+  "train": {
+    "beklenen_cift_sayisi": 600,
+    "goruntu_sayisi": 600,
+    "maske_sayisi": 600,
+    "eslesen_cift_sayisi": 600,
+    "maskesi_eksik_goruntuler": [],
+    "goruntusu_eksik_maskeler": [],
+    "okunamayan_dosyalar": [],
+    "beklenmeyen_boyutlar": [],
+    "boyutu_uyusmayan_ciftler": [],
+    "maske_sorunlari": [],
+    "bos_maskeler": [
+      "train/Ground truth/447_G.png",
+      "train/Ground truth/448_G.png"
+    ],
+    "okunabilen_cift_sayisi": 600,
+    "boyut_dagilimi": {
+      "Original": {
+        "2048x2048": 600
+      },
+      "Ground Truth": {
+        "2048x2048": 600
+      }
+    },
+    "png_renk_modlari": {
+      "Original": {
+        "RGB": 600
+      },
+      "Ground Truth": {
+        "RGB": 592,
+        "RGBA": 8
+      }
+    },
+    "maske_piksel_sayilari": {
+      "0": 2328918913,
+      "255": 187663487
+    },
+    "degeri_iceren_maske_sayilari": {
+      "0": 600,
+      "255": 598
+    }
+  },
+  "test": {
+    "beklenen_cift_sayisi": 200,
+    "goruntu_sayisi": 200,
+    "maske_sayisi": 200,
+    "eslesen_cift_sayisi": 200,
+    "maskesi_eksik_goruntuler": [],
+    "goruntusu_eksik_maskeler": [],
+    "okunamayan_dosyalar": [],
+    "beklenmeyen_boyutlar": [],
+    "boyutu_uyusmayan_ciftler": [],
+    "maske_sorunlari": [],
+    "bos_maskeler": [],
+    "okunabilen_cift_sayisi": 200,
+    "boyut_dagilimi": {
+      "Original": {
+        "2048x2048": 200
+      },
+      "Ground Truth": {
+        "2048x2048": 200
+      }
+    },
+    "png_renk_modlari": {
+      "Original": {
+        "RGB": 200
+      },
+      "Ground Truth": {
+        "RGB": 198,
+        "RGBA": 2
+      }
+    },
+    "maske_piksel_sayilari": {
+      "0": 779075628,
+      "255": 59785172
+    },
+    "degeri_iceren_maske_sayilari": {
+      "0": 200,
+      "255": 200
+    }
+  },
+  "ornek_gorseller": [
+    "train_1_A.png",
+    "train_300_D.png",
+    "train_600_N.png"
+  ],
+  "denetim_basarili": true
+}

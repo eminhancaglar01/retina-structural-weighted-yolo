@@ -1,0 +1,41 @@
+# Yerel veriler ve çalışma çıktıları
+/data/
+/runs/
+/weights/
+/checkpoints/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.engine
+*.rar
+*.zip
+*.cache
+
+# Ortamlar ve araç önbellekleri
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Yerel kimlik bilgileri ve servis ayarları
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials*.json
+client_secret*.json
+settings.json
+.netrc
+*.log

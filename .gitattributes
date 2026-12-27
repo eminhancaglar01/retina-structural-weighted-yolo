@@ -1,0 +1,2 @@
+# Preserve the exact bytes of archived records and other delivery files across Git checkouts.
+* -text

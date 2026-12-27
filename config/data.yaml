@@ -1,0 +1,5 @@
+train: images/train
+val: images/val
+channels: 3
+names:
+  0: gap

@@ -1,0 +1,29 @@
+{
+  "seed_output_cases": {
+    "evaluation/val/lambda_8/seed_42": true,
+    "evaluation/val/lambda_8/seed_43": true,
+    "evaluation/val/lambda_8/seed_44": true,
+    "evaluation/test/lambda_8/seed_42": true,
+    "evaluation/test/lambda_8/seed_43": true,
+    "evaluation/test/lambda_8/seed_44": true
+  },
+  "portable_check": "Yerel yapılandırma ve 17 arşiv koşusu doğrulandı. Proje kökü Alternate location\ndata/raw/fives · yerel girdi gerekli\ndata/processed/yolo_gap_full · yerel girdi gerekli\ndata/processed/yolo_gap_test · yerel girdi gerekli\nweights/yolo26n.pt · yerel girdi gerekli\n",
+  "weight_present_check": "Yerel yapılandırma ve 17 arşiv koşusu doğrulandı. Proje kökü Alternate location\ndata/raw/fives · yerel girdi gerekli\ndata/processed/yolo_gap_full · yerel girdi gerekli\ndata/processed/yolo_gap_test · yerel girdi gerekli\nweights/yolo26n.pt · var\n",
+  "compiled_python": 63,
+  "existing_tests": "test_asymmetric_scale_and_padding (test_repair_box_coordinates.RepairCoordinatesTests.test_asymmetric_scale_and_padding) ... ok\ntest_boundary_clips_before_offset (test_repair_box_coordinates.RepairCoordinatesTests.test_boundary_clips_before_offset) ... ok\ntest_empty_and_invalid (test_repair_box_coordinates.RepairCoordinatesTests.test_empty_and_invalid) ... ok\ntest_no_padding (test_repair_box_coordinates.RepairCoordinatesTests.test_no_padding) ... ok\ntest_predictor_and_validator_share_part_to_mask_step (test_repair_box_coordinates.RepairCoordinatesTests.test_predictor_and_validator_share_part_to_mask_step) ... ok\ntest_rectangular_letterbox_padding (test_repair_box_coordinates.RepairCoordinatesTests.test_rectangular_letterbox_padding) ... ok\ntest_equally_good_realistic_geometry_is_rejected (test_repair_vessels.RepairTests.test_equally_good_realistic_geometry_is_rejected) ... ok\ntest_image_boundary_cannot_wrap (test_repair_vessels.RepairTests.test_image_boundary_cannot_wrap) ... ok\ntest_missing_endpoints_and_low_evidence_reject (test_repair_vessels.RepairTests.test_missing_endpoints_and_low_evidence_reject) ... ok\ntest_no_prediction_leaves_mask_unchanged (test_repair_vessels.RepairTests.test_no_prediction_leaves_mask_unchanged) ... ok\ntest_preserves_existing_vessels_and_connects_tips (test_repair_vessels.RepairTests.test_preserves_existing_vessels_and_connects_tips) ... ok\ntest_third_component_is_forbidden (test_repair_vessels.RepairTests.test_third_component_is_forbidden) ... ok\ntest_accepted_bridge_preserves_existing_foreground (test_repair_vessels_v2.V2Tests.test_accepted_bridge_preserves_existing_foreground) ... ok\ntest_bezier_endpoints_and_tangent_follow_the_vessels (test_repair_vessels_v2.V2Tests.test_bezier_endpoints_and_tangent_follow_the_vessels) ... ok\ntest_extra_vessel_blocks_direct_bridge (test_repair_vessels_v2.V2Tests.test_extra_vessel_blocks_direct_bridge) ... ok\ntest_geometry_rejects_looping_path (test_repair_vessels_v2.V2Tests.test_geometry_rejects_looping_path) ... ok\ntest_no_box_and_flat_image_preserve_mask (test_repair_vessels_v2.V2Tests.test_no_box_and_flat_image_preserve_mask) ... ok\ntest_similar_safe_alternatives_trigger_rejection (test_repair_vessels_v2.V2Tests.test_similar_safe_alternatives_trigger_rejection) ... ok\ntest_width_shrinks_without_lateral_support (test_repair_vessels_v2.V2Tests.test_width_shrinks_without_lateral_support) ... ok\n\n----------------------------------------------------------------------\nRan 19 tests in 0.026s\n\nOK\n",
+  "training_runs_checked": 17,
+  "original_training_artifacts_sha256_checked": 51,
+  "unchanged_previous_package_files": 151,
+  "previous_zip_sha256": "07fd0fe19b24e6aefc1ef615d9c92f6d7fab78ae8456dd6081e35bdc7905db82",
+  "readme_csv_cells_checked": 40,
+  "git_checkout": {
+    "core.autocrlf": [
+      "true",
+      "input"
+    ],
+    "text_attribute": "unset",
+    "files_per_checkout": 159
+  },
+  "git_version": "git version 2.45.1.windows.1",
+  "training_inference_or_external_publication": false
+}
